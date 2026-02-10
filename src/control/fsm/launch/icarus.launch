@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<launch>
+	<node pkg="icarus" type="fsm_node" name="icarus" output="screen">
+        	<!-- <remap from="~odom" to="/vicon_imu_ekf_odom" /> -->
+			
+        <rosparam command="load" file="$(find icarus)/config/config.yaml" />
+	</node>
+</launch>

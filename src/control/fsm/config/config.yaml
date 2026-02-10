@@ -1,0 +1,32 @@
+mass: 2
+gravity: 9.80655
+mode: 0 #0 for p-v cascade PID controller; 1 for p-v-a cascade PID controller
+kpx: 2.0
+kpy: 2.0
+kpz: 2.0
+kpyaw: 2
+
+kpa: 1.0
+
+kix: 0.0
+kiy: 0.0
+kiz: 0.0
+kiyaw: 0.0
+kdx: 0.0
+kdy: 0.0
+kdz: 0.0
+kdyaw: 0.0
+v_max_x: 1.0
+v_max_y: 1.0
+v_max_z: 1.0
+v_min_x: 0.05
+v_min_y: 0.05
+v_min_z: 0.05
+yaw_rate_max: 3.0
+yaw_rate_min: 0.05
+safe_batt: 22.2
+sample_rate: 10
+is_sync: false
+timeOffset: 0
+cmd_topic: /mavros/setpoint_raw/local
+odom_topic: /robot/dlio/odom_node/odom
